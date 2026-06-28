@@ -1,0 +1,2548 @@
+﻿[
+    {
+        "id":  1,
+        "ndex":  "#0001",
+        "name_en":  "Bulbasaur",
+        "types":  [
+                      "Grass",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  2,
+        "ndex":  "#0002",
+        "name_en":  "Ivysaur",
+        "types":  [
+                      "Grass",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  3,
+        "ndex":  "#0003",
+        "name_en":  "Venusaur",
+        "types":  [
+                      "Grass",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  4,
+        "ndex":  "#0004",
+        "name_en":  "Charmander",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  5,
+        "ndex":  "#0005",
+        "name_en":  "Charmeleon",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  6,
+        "ndex":  "#0006",
+        "name_en":  "Charizard",
+        "types":  [
+                      "Fire",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  7,
+        "ndex":  "#0007",
+        "name_en":  "Squirtle",
+        "types":  [
+                      "Water"
+                  ]
+    },
+    {
+        "id":  8,
+        "ndex":  "#0008",
+        "name_en":  "Wartortle",
+        "types":  [
+                      "Water"
+                  ]
+    },
+    {
+        "id":  9,
+        "ndex":  "#0009",
+        "name_en":  "Blastoise",
+        "types":  [
+                      "Water"
+                  ]
+    },
+    {
+        "id":  10,
+        "ndex":  "#0016",
+        "name_en":  "Pidgey",
+        "types":  [
+                      "Normal",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  11,
+        "ndex":  "#0017",
+        "name_en":  "Pidgeotto",
+        "types":  [
+                      "Normal",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  12,
+        "ndex":  "#0018",
+        "name_en":  "Pidgeot",
+        "types":  [
+                      "Normal",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  13,
+        "ndex":  "#0043",
+        "name_en":  "Oddish",
+        "types":  [
+                      "Grass",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  14,
+        "ndex":  "#0044",
+        "name_en":  "Gloom",
+        "types":  [
+                      "Grass",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  15,
+        "ndex":  "#0045",
+        "name_en":  "Vileplume",
+        "types":  [
+                      "Grass",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  16,
+        "ndex":  "#0182",
+        "name_en":  "Bellossom",
+        "types":  [
+                      "Grass"
+                  ]
+    },
+    {
+        "id":  17,
+        "ndex":  "#0046",
+        "name_en":  "Paras",
+        "types":  [
+                      "Bug",
+                      "Grass"
+                  ]
+    },
+    {
+        "id":  18,
+        "ndex":  "#0047",
+        "name_en":  "Parasect",
+        "types":  [
+                      "Bug",
+                      "Grass"
+                  ]
+    },
+    {
+        "id":  19,
+        "ndex":  "#0048",
+        "name_en":  "Venonat",
+        "types":  [
+                      "Bug",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  20,
+        "ndex":  "#0049",
+        "name_en":  "Venomoth",
+        "types":  [
+                      "Bug",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  21,
+        "ndex":  "#0069",
+        "name_en":  "Bellsprout",
+        "types":  [
+                      "Grass",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  22,
+        "ndex":  "#0070",
+        "name_en":  "Weepinbell",
+        "types":  [
+                      "Grass",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  23,
+        "ndex":  "#0071",
+        "name_en":  "Victreebel",
+        "types":  [
+                      "Grass",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  24,
+        "ndex":  "#0079",
+        "name_en":  "Slowpoke",
+        "types":  [
+                      "Water",
+                      "Psychic"
+                  ]
+    },
+    {
+        "id":  25,
+        "ndex":  "#0080",
+        "name_en":  "Slowbro",
+        "types":  [
+                      "Water",
+                      "Psychic"
+                  ]
+    },
+    {
+        "id":  26,
+        "ndex":  "#0199",
+        "name_en":  "Slowking",
+        "types":  [
+                      "Water",
+                      "Psychic"
+                  ]
+    },
+    {
+        "id":  27,
+        "ndex":  "#0081",
+        "name_en":  "Magnemite",
+        "types":  [
+                      "Electric",
+                      "Steel"
+                  ]
+    },
+    {
+        "id":  28,
+        "ndex":  "#0082",
+        "name_en":  "Magneton",
+        "types":  [
+                      "Electric",
+                      "Steel"
+                  ]
+    },
+    {
+        "id":  29,
+        "ndex":  "#0462",
+        "name_en":  "Magnezone",
+        "types":  [
+                      "Electric",
+                      "Steel"
+                  ]
+    },
+    {
+        "id":  30,
+        "ndex":  "#0095",
+        "name_en":  "Onix",
+        "types":  [
+                      "Rock",
+                      "Ground"
+                  ]
+    },
+    {
+        "id":  31,
+        "ndex":  "#0208",
+        "name_en":  "Steelix",
+        "types":  [
+                      "Steel",
+                      "Ground"
+                  ]
+    },
+    {
+        "id":  32,
+        "ndex":  "#0104",
+        "name_en":  "Cubone",
+        "types":  [
+                      "Ground"
+                  ]
+    },
+    {
+        "id":  33,
+        "ndex":  "#0105",
+        "name_en":  "Marowak",
+        "types":  [
+                      "Ground"
+                  ]
+    },
+    {
+        "id":  34,
+        "ndex":  "#0236",
+        "name_en":  "Tyrogue",
+        "types":  [
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  35,
+        "ndex":  "#0106",
+        "name_en":  "Hitmonlee",
+        "types":  [
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  36,
+        "ndex":  "#0107",
+        "name_en":  "Hitmonchan",
+        "types":  [
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  37,
+        "ndex":  "#0237",
+        "name_en":  "Hitmontop",
+        "types":  [
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  38,
+        "ndex":  "#0109",
+        "name_en":  "Koffing",
+        "types":  [
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  39,
+        "ndex":  "#0110",
+        "name_en":  "Weezing",
+        "types":  [
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  40,
+        "ndex":  "#0114",
+        "name_en":  "Tangela",
+        "types":  [
+                      "Grass"
+                  ]
+    },
+    {
+        "id":  41,
+        "ndex":  "#0465",
+        "name_en":  "Tangrowth",
+        "types":  [
+                      "Grass"
+                  ]
+    },
+    {
+        "id":  42,
+        "ndex":  "#0123",
+        "name_en":  "Scyther",
+        "types":  [
+                      "Bug",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  43,
+        "ndex":  "#0212",
+        "name_en":  "Scizor",
+        "types":  [
+                      "Bug",
+                      "Steel"
+                  ]
+    },
+    {
+        "id":  44,
+        "ndex":  "#0127",
+        "name_en":  "Pinsir",
+        "types":  [
+                      "Bug"
+                  ]
+    },
+    {
+        "id":  45,
+        "ndex":  "#0129",
+        "name_en":  "Magikarp",
+        "types":  [
+                      "Water"
+                  ]
+    },
+    {
+        "id":  46,
+        "ndex":  "#0130",
+        "name_en":  "Gyarados",
+        "types":  [
+                      "Water",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  47,
+        "ndex":  "#0132",
+        "name_en":  "Ditto",
+        "types":  [
+                      "Normal"
+                  ]
+    },
+    {
+        "id":  48,
+        "ndex":  "#0163",
+        "name_en":  "Hoothoot",
+        "types":  [
+                      "Normal",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  49,
+        "ndex":  "#0164",
+        "name_en":  "Noctowl",
+        "types":  [
+                      "Normal",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  50,
+        "ndex":  "#0214",
+        "name_en":  "Heracross",
+        "types":  [
+                      "Bug",
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  51,
+        "ndex":  "#0313",
+        "name_en":  "Volbeat",
+        "types":  [
+                      "Bug"
+                  ]
+    },
+    {
+        "id":  52,
+        "ndex":  "#0314",
+        "name_en":  "Illumise",
+        "types":  [
+                      "Bug"
+                  ]
+    },
+    {
+        "id":  53,
+        "ndex":  "#0316",
+        "name_en":  "Gulpin",
+        "types":  [
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  54,
+        "ndex":  "#0317",
+        "name_en":  "Swalot",
+        "types":  [
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  55,
+        "ndex":  "#0331",
+        "name_en":  "Cacnea",
+        "types":  [
+                      "Grass"
+                  ]
+    },
+    {
+        "id":  56,
+        "ndex":  "#0332",
+        "name_en":  "Cacturne",
+        "types":  [
+                      "Grass",
+                      "Dark"
+                  ]
+    },
+    {
+        "id":  57,
+        "ndex":  "#0415",
+        "name_en":  "Combee",
+        "types":  [
+                      "Bug",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  58,
+        "ndex":  "#0416",
+        "name_en":  "Vespiquen",
+        "types":  [
+                      "Bug",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  59,
+        "ndex":  "#0422",
+        "name_en":  "Shellos",
+        "types":  [
+                      "Water"
+                  ]
+    },
+    {
+        "id":  60,
+        "ndex":  "#0423",
+        "name_en":  "Gastrodon",
+        "types":  [
+                      "Water",
+                      "Ground"
+                  ]
+    },
+    {
+        "id":  61,
+        "ndex":  "#0425",
+        "name_en":  "Drifloon",
+        "types":  [
+                      "Ghost",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  62,
+        "ndex":  "#0426",
+        "name_en":  "Drifblim",
+        "types":  [
+                      "Ghost",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  63,
+        "ndex":  "#0529",
+        "name_en":  "Drilbur",
+        "types":  [
+                      "Ground"
+                  ]
+    },
+    {
+        "id":  64,
+        "ndex":  "#0530",
+        "name_en":  "Excadrill",
+        "types":  [
+                      "Ground",
+                      "Steel"
+                  ]
+    },
+    {
+        "id":  65,
+        "ndex":  "#0532",
+        "name_en":  "Timburr",
+        "types":  [
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  66,
+        "ndex":  "#0533",
+        "name_en":  "Gurdurr",
+        "types":  [
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  67,
+        "ndex":  "#0534",
+        "name_en":  "Conkeldurr",
+        "types":  [
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  68,
+        "ndex":  "#0607",
+        "name_en":  "Litwick",
+        "types":  [
+                      "Ghost",
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  69,
+        "ndex":  "#0608",
+        "name_en":  "Lampent",
+        "types":  [
+                      "Ghost",
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  70,
+        "ndex":  "#0609",
+        "name_en":  "Chandelure",
+        "types":  [
+                      "Ghost",
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  71,
+        "ndex":  "#0610",
+        "name_en":  "Axew",
+        "types":  [
+                      "Dragon"
+                  ]
+    },
+    {
+        "id":  72,
+        "ndex":  "#0611",
+        "name_en":  "Fraxure",
+        "types":  [
+                      "Dragon"
+                  ]
+    },
+    {
+        "id":  73,
+        "ndex":  "#0612",
+        "name_en":  "Haxorus",
+        "types":  [
+                      "Dragon"
+                  ]
+    },
+    {
+        "id":  74,
+        "ndex":  "#0704",
+        "name_en":  "Goomy",
+        "types":  [
+                      "Dragon"
+                  ]
+    },
+    {
+        "id":  75,
+        "ndex":  "#0705",
+        "name_en":  "Sliggoo",
+        "types":  [
+                      "Dragon"
+                  ]
+    },
+    {
+        "id":  76,
+        "ndex":  "#0706",
+        "name_en":  "Goodra",
+        "types":  [
+                      "Dragon"
+                  ]
+    },
+    {
+        "id":  77,
+        "ndex":  "#0845",
+        "name_en":  "Cramorant",
+        "types":  [
+                      "Flying",
+                      "Water"
+                  ]
+    },
+    {
+        "id":  78,
+        "ndex":  "#0172",
+        "name_en":  "Pichu",
+        "types":  [
+                      "Electric"
+                  ]
+    },
+    {
+        "id":  79,
+        "ndex":  "#0025",
+        "name_en":  "Pikachu",
+        "types":  [
+                      "Electric"
+                  ]
+    },
+    {
+        "id":  80,
+        "ndex":  "#0026",
+        "name_en":  "Raichu",
+        "types":  [
+                      "Electric"
+                  ]
+    },
+    {
+        "id":  81,
+        "ndex":  "#0041",
+        "name_en":  "Zubat",
+        "types":  [
+                      "Poison",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  82,
+        "ndex":  "#0042",
+        "name_en":  "Golbat",
+        "types":  [
+                      "Poison",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  83,
+        "ndex":  "#0169",
+        "name_en":  "Crobat",
+        "types":  [
+                      "Poison",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  84,
+        "ndex":  "#0052",
+        "name_en":  "Meowth",
+        "types":  [
+                      "Normal"
+                  ]
+    },
+    {
+        "id":  85,
+        "ndex":  "#0053",
+        "name_en":  "Persian",
+        "types":  [
+                      "Normal"
+                  ]
+    },
+    {
+        "id":  86,
+        "ndex":  "#0054",
+        "name_en":  "Psyduck",
+        "types":  [
+                      "Water"
+                  ]
+    },
+    {
+        "id":  87,
+        "ndex":  "#0055",
+        "name_en":  "Golduck",
+        "types":  [
+                      "Water"
+                  ]
+    },
+    {
+        "id":  88,
+        "ndex":  "#0058",
+        "name_en":  "Growlithe",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  89,
+        "ndex":  "#0059",
+        "name_en":  "Arcanine",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  90,
+        "ndex":  "#0083",
+        "name_en":  "Farfetch\u0027d",
+        "types":  [
+                      "Normal",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  91,
+        "ndex":  "#0088",
+        "name_en":  "Grimer",
+        "types":  [
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  92,
+        "ndex":  "#0089",
+        "name_en":  "Muk",
+        "types":  [
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  93,
+        "ndex":  "#0092",
+        "name_en":  "Gastly",
+        "types":  [
+                      "Ghost",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  94,
+        "ndex":  "#0093",
+        "name_en":  "Haunter",
+        "types":  [
+                      "Ghost",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  95,
+        "ndex":  "#0094",
+        "name_en":  "Gengar",
+        "types":  [
+                      "Ghost",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  96,
+        "ndex":  "#0100",
+        "name_en":  "Voltorb",
+        "types":  [
+                      "Electric"
+                  ]
+    },
+    {
+        "id":  97,
+        "ndex":  "#0101",
+        "name_en":  "Electrode",
+        "types":  [
+                      "Electric"
+                  ]
+    },
+    {
+        "id":  98,
+        "ndex":  "#0102",
+        "name_en":  "Exeggcute",
+        "types":  [
+                      "Grass",
+                      "Psychic"
+                  ]
+    },
+    {
+        "id":  99,
+        "ndex":  "#0103",
+        "name_en":  "Exeggutor",
+        "types":  [
+                      "Grass",
+                      "Psychic"
+                  ]
+    },
+    {
+        "id":  100,
+        "ndex":  "#0440",
+        "name_en":  "Happiny",
+        "types":  [
+                      "Normal"
+                  ]
+    },
+    {
+        "id":  101,
+        "ndex":  "#0113",
+        "name_en":  "Chansey",
+        "types":  [
+                      "Normal"
+                  ]
+    },
+    {
+        "id":  102,
+        "ndex":  "#0242",
+        "name_en":  "Blissey",
+        "types":  [
+                      "Normal"
+                  ]
+    },
+    {
+        "id":  103,
+        "ndex":  "#0239",
+        "name_en":  "Elekid",
+        "types":  [
+                      "Electric"
+                  ]
+    },
+    {
+        "id":  104,
+        "ndex":  "#0125",
+        "name_en":  "Electabuzz",
+        "types":  [
+                      "Electric"
+                  ]
+    },
+    {
+        "id":  105,
+        "ndex":  "#0466",
+        "name_en":  "Electivire",
+        "types":  [
+                      "Electric"
+                  ]
+    },
+    {
+        "id":  106,
+        "ndex":  "#0131",
+        "name_en":  "Lapras",
+        "types":  [
+                      "Water",
+                      "Ice"
+                  ]
+    },
+    {
+        "id":  107,
+        "ndex":  "#0446",
+        "name_en":  "Munchlax",
+        "types":  [
+                      "Normal"
+                  ]
+    },
+    {
+        "id":  108,
+        "ndex":  "#0143",
+        "name_en":  "Snorlax",
+        "types":  [
+                      "Normal"
+                  ]
+    },
+    {
+        "id":  109,
+        "ndex":  "#0167",
+        "name_en":  "Spinarak",
+        "types":  [
+                      "Bug",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  110,
+        "ndex":  "#0168",
+        "name_en":  "Ariados",
+        "types":  [
+                      "Bug",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  111,
+        "ndex":  "#0179",
+        "name_en":  "Mareep",
+        "types":  [
+                      "Electric"
+                  ]
+    },
+    {
+        "id":  112,
+        "ndex":  "#0180",
+        "name_en":  "Flaaffy",
+        "types":  [
+                      "Electric"
+                  ]
+    },
+    {
+        "id":  113,
+        "ndex":  "#0181",
+        "name_en":  "Ampharos",
+        "types":  [
+                      "Electric"
+                  ]
+    },
+    {
+        "id":  114,
+        "ndex":  "#0298",
+        "name_en":  "Azurill",
+        "types":  [
+                      "Normal",
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  115,
+        "ndex":  "#0183",
+        "name_en":  "Marill",
+        "types":  [
+                      "Water",
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  116,
+        "ndex":  "#0184",
+        "name_en":  "Azumarill",
+        "types":  [
+                      "Water",
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  117,
+        "ndex":  "#0194",
+        "name_en":  "Wooper",
+        "types":  [
+                      "Poison",
+                      "Ground"
+                  ]
+    },
+    {
+        "id":  118,
+        "ndex":  "#0980",
+        "name_en":  "Clodsire",
+        "types":  [
+                      "Poison",
+                      "Ground"
+                  ]
+    },
+    {
+        "id":  119,
+        "ndex":  "#0235",
+        "name_en":  "Smeargle",
+        "types":  [
+                      "Normal"
+                  ]
+    },
+    {
+        "id":  120,
+        "ndex":  "#0255",
+        "name_en":  "Torchic",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  121,
+        "ndex":  "#0256",
+        "name_en":  "Combusken",
+        "types":  [
+                      "Fire",
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  122,
+        "ndex":  "#0257",
+        "name_en":  "Blaziken",
+        "types":  [
+                      "Fire",
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  123,
+        "ndex":  "#0278",
+        "name_en":  "Wingull",
+        "types":  [
+                      "Water",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  124,
+        "ndex":  "#0279",
+        "name_en":  "Pelipper",
+        "types":  [
+                      "Water",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  125,
+        "ndex":  "#0296",
+        "name_en":  "Makuhita",
+        "types":  [
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  126,
+        "ndex":  "#0297",
+        "name_en":  "Hariyama",
+        "types":  [
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  127,
+        "ndex":  "#0359",
+        "name_en":  "Absol",
+        "types":  [
+                      "Dark"
+                  ]
+    },
+    {
+        "id":  128,
+        "ndex":  "#0393",
+        "name_en":  "Piplup",
+        "types":  [
+                      "Water"
+                  ]
+    },
+    {
+        "id":  129,
+        "ndex":  "#0394",
+        "name_en":  "Prinplup",
+        "types":  [
+                      "Water"
+                  ]
+    },
+    {
+        "id":  130,
+        "ndex":  "#0395",
+        "name_en":  "Empoleon",
+        "types":  [
+                      "Water",
+                      "Steel"
+                  ]
+    },
+    {
+        "id":  131,
+        "ndex":  "#0531",
+        "name_en":  "Audino",
+        "types":  [
+                      "Normal"
+                  ]
+    },
+    {
+        "id":  132,
+        "ndex":  "#0568",
+        "name_en":  "Trubbish",
+        "types":  [
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  133,
+        "ndex":  "#0569",
+        "name_en":  "Garbodor",
+        "types":  [
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  134,
+        "ndex":  "#0570",
+        "name_en":  "Zorua",
+        "types":  [
+                      "Dark"
+                  ]
+    },
+    {
+        "id":  135,
+        "ndex":  "#0571",
+        "name_en":  "Zoroark",
+        "types":  [
+                      "Dark"
+                  ]
+    },
+    {
+        "id":  136,
+        "ndex":  "#0572",
+        "name_en":  "Minccino",
+        "types":  [
+                      "Normal"
+                  ]
+    },
+    {
+        "id":  137,
+        "ndex":  "#0573",
+        "name_en":  "Cinccino",
+        "types":  [
+                      "Normal"
+                  ]
+    },
+    {
+        "id":  138,
+        "ndex":  "#0736",
+        "name_en":  "Grubbin",
+        "types":  [
+                      "Bug"
+                  ]
+    },
+    {
+        "id":  139,
+        "ndex":  "#0737",
+        "name_en":  "Charjabug",
+        "types":  [
+                      "Bug",
+                      "Electric"
+                  ]
+    },
+    {
+        "id":  140,
+        "ndex":  "#0738",
+        "name_en":  "Vikavolt",
+        "types":  [
+                      "Bug",
+                      "Electric"
+                  ]
+    },
+    {
+        "id":  141,
+        "ndex":  "#0778",
+        "name_en":  "Mimikyu",
+        "types":  [
+                      "Ghost",
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  142,
+        "ndex":  "#0921",
+        "name_en":  "Pawmi",
+        "types":  [
+                      "Electric"
+                  ]
+    },
+    {
+        "id":  143,
+        "ndex":  "#0922",
+        "name_en":  "Pawmo",
+        "types":  [
+                      "Electric",
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  144,
+        "ndex":  "#0923",
+        "name_en":  "Pawmot",
+        "types":  [
+                      "Electric",
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  145,
+        "ndex":  "#0978",
+        "name_en":  "Tatsugiri",
+        "types":  [
+                      "Dragon",
+                      "Water"
+                  ]
+    },
+    {
+        "id":  146,
+        "ndex":  "#0023",
+        "name_en":  "Ekans",
+        "types":  [
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  147,
+        "ndex":  "#0024",
+        "name_en":  "Arbok",
+        "types":  [
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  148,
+        "ndex":  "#0173",
+        "name_en":  "Cleffa",
+        "types":  [
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  149,
+        "ndex":  "#0035",
+        "name_en":  "Clefairy",
+        "types":  [
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  150,
+        "ndex":  "#0036",
+        "name_en":  "Clefable",
+        "types":  [
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  151,
+        "ndex":  "#0174",
+        "name_en":  "Igglybuff",
+        "types":  [
+                      "Normal",
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  152,
+        "ndex":  "#0039",
+        "name_en":  "Jigglypuff",
+        "types":  [
+                      "Normal",
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  153,
+        "ndex":  "#0040",
+        "name_en":  "Wigglytuff",
+        "types":  [
+                      "Normal",
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  154,
+        "ndex":  "#0050",
+        "name_en":  "Diglett",
+        "types":  [
+                      "Ground"
+                  ]
+    },
+    {
+        "id":  155,
+        "ndex":  "#0051",
+        "name_en":  "Dugtrio",
+        "types":  [
+                      "Ground"
+                  ]
+    },
+    {
+        "id":  156,
+        "ndex":  "#0066",
+        "name_en":  "Machop",
+        "types":  [
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  157,
+        "ndex":  "#0067",
+        "name_en":  "Machoke",
+        "types":  [
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  158,
+        "ndex":  "#0068",
+        "name_en":  "Machamp",
+        "types":  [
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  159,
+        "ndex":  "#0074",
+        "name_en":  "Geodude",
+        "types":  [
+                      "Rock",
+                      "Ground"
+                  ]
+    },
+    {
+        "id":  160,
+        "ndex":  "#0075",
+        "name_en":  "Graveler",
+        "types":  [
+                      "Rock",
+                      "Ground"
+                  ]
+    },
+    {
+        "id":  161,
+        "ndex":  "#0076",
+        "name_en":  "Golem",
+        "types":  [
+                      "Rock",
+                      "Ground"
+                  ]
+    },
+    {
+        "id":  162,
+        "ndex":  "#0240",
+        "name_en":  "Magby",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  163,
+        "ndex":  "#0126",
+        "name_en":  "Magmar",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  164,
+        "ndex":  "#0467",
+        "name_en":  "Magmortar",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  165,
+        "ndex":  "#0438",
+        "name_en":  "Bonsly",
+        "types":  [
+                      "Rock"
+                  ]
+    },
+    {
+        "id":  166,
+        "ndex":  "#0185",
+        "name_en":  "Sudowoodo",
+        "types":  [
+                      "Rock"
+                  ]
+    },
+    {
+        "id":  167,
+        "ndex":  "#0198",
+        "name_en":  "Murkrow",
+        "types":  [
+                      "Dark",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  168,
+        "ndex":  "#0430",
+        "name_en":  "Honchkrow",
+        "types":  [
+                      "Dark",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  169,
+        "ndex":  "#0246",
+        "name_en":  "Larvitar",
+        "types":  [
+                      "Rock",
+                      "Ground"
+                  ]
+    },
+    {
+        "id":  170,
+        "ndex":  "#0247",
+        "name_en":  "Pupitar",
+        "types":  [
+                      "Rock",
+                      "Ground"
+                  ]
+    },
+    {
+        "id":  171,
+        "ndex":  "#0248",
+        "name_en":  "Tyranitar",
+        "types":  [
+                      "Rock",
+                      "Dark"
+                  ]
+    },
+    {
+        "id":  172,
+        "ndex":  "#0270",
+        "name_en":  "Lotad",
+        "types":  [
+                      "Water",
+                      "Grass"
+                  ]
+    },
+    {
+        "id":  173,
+        "ndex":  "#0271",
+        "name_en":  "Lombre",
+        "types":  [
+                      "Water",
+                      "Grass"
+                  ]
+    },
+    {
+        "id":  174,
+        "ndex":  "#0272",
+        "name_en":  "Ludicolo",
+        "types":  [
+                      "Water",
+                      "Grass"
+                  ]
+    },
+    {
+        "id":  175,
+        "ndex":  "#0303",
+        "name_en":  "Mawile",
+        "types":  [
+                      "Steel",
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  176,
+        "ndex":  "#0324",
+        "name_en":  "Torkoal",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  177,
+        "ndex":  "#0401",
+        "name_en":  "Kricketot",
+        "types":  [
+                      "Bug"
+                  ]
+    },
+    {
+        "id":  178,
+        "ndex":  "#0402",
+        "name_en":  "Kricketune",
+        "types":  [
+                      "Bug"
+                  ]
+    },
+    {
+        "id":  179,
+        "ndex":  "#0441",
+        "name_en":  "Chatot",
+        "types":  [
+                      "Normal",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  180,
+        "ndex":  "#0447",
+        "name_en":  "Riolu",
+        "types":  [
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  181,
+        "ndex":  "#0448",
+        "name_en":  "Lucario",
+        "types":  [
+                      "Fighting",
+                      "Steel"
+                  ]
+    },
+    {
+        "id":  182,
+        "ndex":  "#0479",
+        "name_en":  "Rotom",
+        "types":  [
+                      "Electric",
+                      "Normal"
+                  ]
+    },
+    {
+        "id":  183,
+        "ndex":  "#0636",
+        "name_en":  "Larvesta",
+        "types":  [
+                      "Bug",
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  184,
+        "ndex":  "#0637",
+        "name_en":  "Volcarona",
+        "types":  [
+                      "Bug",
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  185,
+        "ndex":  "#0722",
+        "name_en":  "Rowlet",
+        "types":  [
+                      "Grass",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  186,
+        "ndex":  "#0723",
+        "name_en":  "Dartrix",
+        "types":  [
+                      "Grass",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  187,
+        "ndex":  "#0724",
+        "name_en":  "Decidueye",
+        "types":  [
+                      "Grass",
+                      "Ghost"
+                  ]
+    },
+    {
+        "id":  188,
+        "ndex":  "#0813",
+        "name_en":  "Scorbunny",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  189,
+        "ndex":  "#0814",
+        "name_en":  "Raboot",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  190,
+        "ndex":  "#0815",
+        "name_en":  "Cinderace",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  191,
+        "ndex":  "#0819",
+        "name_en":  "Skwovet",
+        "types":  [
+                      "Normal"
+                  ]
+    },
+    {
+        "id":  192,
+        "ndex":  "#0820",
+        "name_en":  "Greedent",
+        "types":  [
+                      "Normal"
+                  ]
+    },
+    {
+        "id":  193,
+        "ndex":  "#0837",
+        "name_en":  "Rolycoly",
+        "types":  [
+                      "Rock"
+                  ]
+    },
+    {
+        "id":  194,
+        "ndex":  "#0838",
+        "name_en":  "Carkol",
+        "types":  [
+                      "Rock",
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  195,
+        "ndex":  "#0839",
+        "name_en":  "Coalossal",
+        "types":  [
+                      "Rock",
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  196,
+        "ndex":  "#0848",
+        "name_en":  "Toxel",
+        "types":  [
+                      "Electric",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  197,
+        "ndex":  "#0849",
+        "name_en":  "Toxtricity",
+        "types":  [
+                      "Electric",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  198,
+        "ndex":  "#0926",
+        "name_en":  "Fidough",
+        "types":  [
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  199,
+        "ndex":  "#0927",
+        "name_en":  "Dachsbun",
+        "types":  [
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  200,
+        "ndex":  "#0935",
+        "name_en":  "Charcadet",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  201,
+        "ndex":  "#0936",
+        "name_en":  "Armarouge",
+        "types":  [
+                      "Fire",
+                      "Psychic"
+                  ]
+    },
+    {
+        "id":  202,
+        "ndex":  "#0937",
+        "name_en":  "Ceruledge",
+        "types":  [
+                      "Fire",
+                      "Ghost"
+                  ]
+    },
+    {
+        "id":  203,
+        "ndex":  "#0969",
+        "name_en":  "Glimmet",
+        "types":  [
+                      "Rock",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  204,
+        "ndex":  "#0970",
+        "name_en":  "Glimmora",
+        "types":  [
+                      "Rock",
+                      "Poison"
+                  ]
+    },
+    {
+        "id":  205,
+        "ndex":  "#0999",
+        "name_en":  "Gimmighoul",
+        "types":  [
+                      "Ghost"
+                  ]
+    },
+    {
+        "id":  206,
+        "ndex":  "#1000",
+        "name_en":  "Gholdengo",
+        "types":  [
+                      "Steel",
+                      "Ghost"
+                  ]
+    },
+    {
+        "id":  207,
+        "ndex":  "#0037",
+        "name_en":  "Vulpix",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  208,
+        "ndex":  "#0038",
+        "name_en":  "Ninetales",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  209,
+        "ndex":  "#0060",
+        "name_en":  "Poliwag",
+        "types":  [
+                      "Water"
+                  ]
+    },
+    {
+        "id":  210,
+        "ndex":  "#0061",
+        "name_en":  "Poliwhirl",
+        "types":  [
+                      "Water"
+                  ]
+    },
+    {
+        "id":  211,
+        "ndex":  "#0062",
+        "name_en":  "Poliwrath",
+        "types":  [
+                      "Water",
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  212,
+        "ndex":  "#0186",
+        "name_en":  "Politoed",
+        "types":  [
+                      "Water"
+                  ]
+    },
+    {
+        "id":  213,
+        "ndex":  "#0063",
+        "name_en":  "Abra",
+        "types":  [
+                      "Psychic"
+                  ]
+    },
+    {
+        "id":  214,
+        "ndex":  "#0064",
+        "name_en":  "Kadabra",
+        "types":  [
+                      "Psychic"
+                  ]
+    },
+    {
+        "id":  215,
+        "ndex":  "#0065",
+        "name_en":  "Alakazam",
+        "types":  [
+                      "Psychic"
+                  ]
+    },
+    {
+        "id":  216,
+        "ndex":  "#0439",
+        "name_en":  "Mime Jr.",
+        "types":  [
+                      "Psychic",
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  217,
+        "ndex":  "#0122",
+        "name_en":  "Mr. Mime",
+        "types":  [
+                      "Psychic",
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  218,
+        "ndex":  "#0137",
+        "name_en":  "Porygon",
+        "types":  [
+                      "Normal"
+                  ]
+    },
+    {
+        "id":  219,
+        "ndex":  "#0233",
+        "name_en":  "Porygon2",
+        "types":  [
+                      "Normal"
+                  ]
+    },
+    {
+        "id":  220,
+        "ndex":  "#0474",
+        "name_en":  "Porygon-Z",
+        "types":  [
+                      "Normal"
+                  ]
+    },
+    {
+        "id":  221,
+        "ndex":  "#0147",
+        "name_en":  "Dratini",
+        "types":  [
+                      "Dragon"
+                  ]
+    },
+    {
+        "id":  222,
+        "ndex":  "#0148",
+        "name_en":  "Dragonair",
+        "types":  [
+                      "Dragon"
+                  ]
+    },
+    {
+        "id":  223,
+        "ndex":  "#0149",
+        "name_en":  "Dragonite",
+        "types":  [
+                      "Dragon",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  224,
+        "ndex":  "#0155",
+        "name_en":  "Cyndaquil",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  225,
+        "ndex":  "#0156",
+        "name_en":  "Quilava",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  226,
+        "ndex":  "#0157",
+        "name_en":  "Typhlosion",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  227,
+        "ndex":  "#0200",
+        "name_en":  "Misdreavus",
+        "types":  [
+                      "Ghost"
+                  ]
+    },
+    {
+        "id":  228,
+        "ndex":  "#0429",
+        "name_en":  "Mismagius",
+        "types":  [
+                      "Ghost"
+                  ]
+    },
+    {
+        "id":  229,
+        "ndex":  "#0203",
+        "name_en":  "Girafarig",
+        "types":  [
+                      "Normal",
+                      "Psychic"
+                  ]
+    },
+    {
+        "id":  230,
+        "ndex":  "#0981",
+        "name_en":  "Farigiraf",
+        "types":  [
+                      "Normal",
+                      "Psychic"
+                  ]
+    },
+    {
+        "id":  231,
+        "ndex":  "#0280",
+        "name_en":  "Ralts",
+        "types":  [
+                      "Psychic",
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  232,
+        "ndex":  "#0281",
+        "name_en":  "Kirlia",
+        "types":  [
+                      "Psychic",
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  233,
+        "ndex":  "#0282",
+        "name_en":  "Gardevoir",
+        "types":  [
+                      "Psychic",
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  234,
+        "ndex":  "#0475",
+        "name_en":  "Gallade",
+        "types":  [
+                      "Psychic",
+                      "Fighting"
+                  ]
+    },
+    {
+        "id":  235,
+        "ndex":  "#0311",
+        "name_en":  "Plusle",
+        "types":  [
+                      "Electric"
+                  ]
+    },
+    {
+        "id":  236,
+        "ndex":  "#0312",
+        "name_en":  "Minun",
+        "types":  [
+                      "Electric"
+                  ]
+    },
+    {
+        "id":  237,
+        "ndex":  "#0328",
+        "name_en":  "Trapinch",
+        "types":  [
+                      "Ground"
+                  ]
+    },
+    {
+        "id":  238,
+        "ndex":  "#0329",
+        "name_en":  "Vibrava",
+        "types":  [
+                      "Ground",
+                      "Dragon"
+                  ]
+    },
+    {
+        "id":  239,
+        "ndex":  "#0330",
+        "name_en":  "Flygon",
+        "types":  [
+                      "Ground",
+                      "Dragon"
+                  ]
+    },
+    {
+        "id":  240,
+        "ndex":  "#0333",
+        "name_en":  "Swablu",
+        "types":  [
+                      "Normal",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  241,
+        "ndex":  "#0334",
+        "name_en":  "Altaria",
+        "types":  [
+                      "Dragon",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  242,
+        "ndex":  "#0355",
+        "name_en":  "Duskull",
+        "types":  [
+                      "Ghost"
+                  ]
+    },
+    {
+        "id":  243,
+        "ndex":  "#0356",
+        "name_en":  "Dusclops",
+        "types":  [
+                      "Ghost"
+                  ]
+    },
+    {
+        "id":  244,
+        "ndex":  "#0477",
+        "name_en":  "Dusknoir",
+        "types":  [
+                      "Ghost"
+                  ]
+    },
+    {
+        "id":  245,
+        "ndex":  "#0374",
+        "name_en":  "Beldum",
+        "types":  [
+                      "Steel",
+                      "Psychic"
+                  ]
+    },
+    {
+        "id":  246,
+        "ndex":  "#0375",
+        "name_en":  "Metang",
+        "types":  [
+                      "Steel",
+                      "Psychic"
+                  ]
+    },
+    {
+        "id":  247,
+        "ndex":  "#0376",
+        "name_en":  "Metagross",
+        "types":  [
+                      "Steel",
+                      "Psychic"
+                  ]
+    },
+    {
+        "id":  248,
+        "ndex":  "#0495",
+        "name_en":  "Snivy",
+        "types":  [
+                      "Grass"
+                  ]
+    },
+    {
+        "id":  249,
+        "ndex":  "#0496",
+        "name_en":  "Servine",
+        "types":  [
+                      "Grass"
+                  ]
+    },
+    {
+        "id":  250,
+        "ndex":  "#0497",
+        "name_en":  "Serperior",
+        "types":  [
+                      "Grass"
+                  ]
+    },
+    {
+        "id":  251,
+        "ndex":  "#0656",
+        "name_en":  "Froakie",
+        "types":  [
+                      "Water"
+                  ]
+    },
+    {
+        "id":  252,
+        "ndex":  "#0657",
+        "name_en":  "Frogadier",
+        "types":  [
+                      "Water"
+                  ]
+    },
+    {
+        "id":  253,
+        "ndex":  "#0658",
+        "name_en":  "Greninja",
+        "types":  [
+                      "Water",
+                      "Dark"
+                  ]
+    },
+    {
+        "id":  254,
+        "ndex":  "#0702",
+        "name_en":  "Dedenne",
+        "types":  [
+                      "Electric",
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  255,
+        "ndex":  "#0714",
+        "name_en":  "Noibat",
+        "types":  [
+                      "Flying",
+                      "Dragon"
+                  ]
+    },
+    {
+        "id":  256,
+        "ndex":  "#0715",
+        "name_en":  "Noivern",
+        "types":  [
+                      "Flying",
+                      "Dragon"
+                  ]
+    },
+    {
+        "id":  257,
+        "ndex":  "#0821",
+        "name_en":  "Rookidee",
+        "types":  [
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  258,
+        "ndex":  "#0822",
+        "name_en":  "Corvisquire",
+        "types":  [
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  259,
+        "ndex":  "#0823",
+        "name_en":  "Corviknight",
+        "types":  [
+                      "Flying",
+                      "Steel"
+                  ]
+    },
+    {
+        "id":  260,
+        "ndex":  "#0885",
+        "name_en":  "Dreepy",
+        "types":  [
+                      "Dragon",
+                      "Ghost"
+                  ]
+    },
+    {
+        "id":  261,
+        "ndex":  "#0886",
+        "name_en":  "Drakloak",
+        "types":  [
+                      "Dragon",
+                      "Ghost"
+                  ]
+    },
+    {
+        "id":  262,
+        "ndex":  "#0887",
+        "name_en":  "Dragapult",
+        "types":  [
+                      "Dragon",
+                      "Ghost"
+                  ]
+    },
+    {
+        "id":  263,
+        "ndex":  "#0906",
+        "name_en":  "Sprigatito",
+        "types":  [
+                      "Grass"
+                  ]
+    },
+    {
+        "id":  264,
+        "ndex":  "#0907",
+        "name_en":  "Floragato",
+        "types":  [
+                      "Grass"
+                  ]
+    },
+    {
+        "id":  265,
+        "ndex":  "#0908",
+        "name_en":  "Meowscarada",
+        "types":  [
+                      "Grass",
+                      "Dark"
+                  ]
+    },
+    {
+        "id":  266,
+        "ndex":  "#0940",
+        "name_en":  "Wattrel",
+        "types":  [
+                      "Electric",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  267,
+        "ndex":  "#0941",
+        "name_en":  "Kilowattrel",
+        "types":  [
+                      "Electric",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  268,
+        "ndex":  "#0957",
+        "name_en":  "Tinkatink",
+        "types":  [
+                      "Fairy",
+                      "Steel"
+                  ]
+    },
+    {
+        "id":  269,
+        "ndex":  "#0958",
+        "name_en":  "Tinkatuff",
+        "types":  [
+                      "Fairy",
+                      "Steel"
+                  ]
+    },
+    {
+        "id":  270,
+        "ndex":  "#0959",
+        "name_en":  "Tinkaton",
+        "types":  [
+                      "Fairy",
+                      "Steel"
+                  ]
+    },
+    {
+        "id":  271,
+        "ndex":  "#0142",
+        "name_en":  "Aerodactyl",
+        "types":  [
+                      "Rock",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  272,
+        "ndex":  "#0408",
+        "name_en":  "Cranidos",
+        "types":  [
+                      "Rock"
+                  ]
+    },
+    {
+        "id":  273,
+        "ndex":  "#0409",
+        "name_en":  "Rampardos",
+        "types":  [
+                      "Rock"
+                  ]
+    },
+    {
+        "id":  274,
+        "ndex":  "#0410",
+        "name_en":  "Shieldon",
+        "types":  [
+                      "Rock",
+                      "Steel"
+                  ]
+    },
+    {
+        "id":  275,
+        "ndex":  "#0411",
+        "name_en":  "Bastiodon",
+        "types":  [
+                      "Rock",
+                      "Steel"
+                  ]
+    },
+    {
+        "id":  276,
+        "ndex":  "#0696",
+        "name_en":  "Tyrunt",
+        "types":  [
+                      "Rock",
+                      "Dragon"
+                  ]
+    },
+    {
+        "id":  277,
+        "ndex":  "#0697",
+        "name_en":  "Tyrantrum",
+        "types":  [
+                      "Rock",
+                      "Dragon"
+                  ]
+    },
+    {
+        "id":  278,
+        "ndex":  "#0698",
+        "name_en":  "Amaura",
+        "types":  [
+                      "Rock",
+                      "Ice"
+                  ]
+    },
+    {
+        "id":  279,
+        "ndex":  "#0699",
+        "name_en":  "Aurorus",
+        "types":  [
+                      "Rock",
+                      "Ice"
+                  ]
+    },
+    {
+        "id":  280,
+        "ndex":  "#0133",
+        "name_en":  "Eevee",
+        "types":  [
+                      "Normal"
+                  ]
+    },
+    {
+        "id":  281,
+        "ndex":  "#0134",
+        "name_en":  "Vaporeon",
+        "types":  [
+                      "Water"
+                  ]
+    },
+    {
+        "id":  282,
+        "ndex":  "#0135",
+        "name_en":  "Jolteon",
+        "types":  [
+                      "Electric"
+                  ]
+    },
+    {
+        "id":  283,
+        "ndex":  "#0136",
+        "name_en":  "Flareon",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  284,
+        "ndex":  "#0196",
+        "name_en":  "Espeon",
+        "types":  [
+                      "Psychic"
+                  ]
+    },
+    {
+        "id":  285,
+        "ndex":  "#0197",
+        "name_en":  "Umbreon",
+        "types":  [
+                      "Dark"
+                  ]
+    },
+    {
+        "id":  286,
+        "ndex":  "#0470",
+        "name_en":  "Leafeon",
+        "types":  [
+                      "Grass"
+                  ]
+    },
+    {
+        "id":  287,
+        "ndex":  "#0471",
+        "name_en":  "Glaceon",
+        "types":  [
+                      "Ice"
+                  ]
+    },
+    {
+        "id":  288,
+        "ndex":  "#0700",
+        "name_en":  "Sylveon",
+        "types":  [
+                      "Fairy"
+                  ]
+    },
+    {
+        "id":  289,
+        "ndex":  "#0382",
+        "name_en":  "Kyogre",
+        "types":  [
+                      "Water"
+                  ]
+    },
+    {
+        "id":  290,
+        "ndex":  "#0243",
+        "name_en":  "Raikou",
+        "types":  [
+                      "Electric"
+                  ]
+    },
+    {
+        "id":  291,
+        "ndex":  "#0244",
+        "name_en":  "Entei",
+        "types":  [
+                      "Fire"
+                  ]
+    },
+    {
+        "id":  292,
+        "ndex":  "#0245",
+        "name_en":  "Suicune",
+        "types":  [
+                      "Water"
+                  ]
+    },
+    {
+        "id":  293,
+        "ndex":  "#0721",
+        "name_en":  "Volcanion",
+        "types":  [
+                      "Fire",
+                      "Water"
+                  ]
+    },
+    {
+        "id":  294,
+        "ndex":  "#0144",
+        "name_en":  "Articuno",
+        "types":  [
+                      "Ice",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  295,
+        "ndex":  "#0145",
+        "name_en":  "Zapdos",
+        "types":  [
+                      "Electric",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  296,
+        "ndex":  "#0146",
+        "name_en":  "Moltres",
+        "types":  [
+                      "Fire",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  297,
+        "ndex":  "#0249",
+        "name_en":  "Lugia",
+        "types":  [
+                      "Psychic",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  298,
+        "ndex":  "#0250",
+        "name_en":  "Ho-Oh",
+        "types":  [
+                      "Fire",
+                      "Flying"
+                  ]
+    },
+    {
+        "id":  299,
+        "ndex":  "#0150",
+        "name_en":  "Mewtwo",
+        "types":  [
+                      "Psychic"
+                  ]
+    },
+    {
+        "id":  300,
+        "ndex":  "#0151",
+        "name_en":  "Mew",
+        "types":  [
+                      "Psychic"
+                  ]
+    }
+]

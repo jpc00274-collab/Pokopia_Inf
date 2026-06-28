@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Pokopia 통합 공략 - PWA 도감 (로컬 단일 실행형)</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pokopia: {
+              purple: "#A77FFF",
+              light: "#DAC9FF",
+              dark: "#6353A6",
+              bg: "#F8F6FF"
+            }
+          },
+          fontFamily: {
+            sans: ['Outfit', 'Noto Sans KR', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Hide scrollbar for Chrome, Safari and Opera */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    /* Hide scrollbar for IE, Edge and Firefox */
+    .no-scrollbar {
+      -ms-overflow-style: none;  /* IE and Edge */
+      scrollbar-width: none;  /* Firefox */
+    }
+    body {
+      background-color: #0f172a;
+      -webkit-tap-highlight-color: transparent;
+    }
+  </style>
+</head>
+<body className="font-sans min-h-screen flex items-center justify-center">
+
+  <!-- Mobile Mockup Shell -->
+  <div class="w-full max-w-md h-screen min-h-screen bg-slate-50 shadow-2xl relative overflow-hidden flex flex-col mx-auto border-x border-slate-800">
+    
+    <!-- Header Bar -->
+    <header class="px-4 py-3.5 bg-gradient-to-r from-pokopia-dark to-pokopia-purple text-white shadow-sm shrink-0 flex items-center justify-between z-10">
+      <div class="flex flex-col">
+        <h1 class="text-base font-extrabold tracking-tight">
+          POKOPIA <span class="text-pokopia-light font-medium">통합 도감</span>
+        </h1>
+        <span class="text-[10px] text-pokopia-light font-semibold -mt-0.5 tracking-wider uppercase">
+          Local Single WebApp
+        </span>
+      </div>
+      <!-- Total Progress Badge -->
+      <div id="header-progress" class="bg-white/10 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold border border-white/15">
+        수집율: 0%
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main id="main-content" class="flex-1 overflow-hidden relative">
+      <!-- Active Tab HTML Content will be injected here -->
+    </main>
+
+    <!-- Bottom Sticky Tab Bar -->
+    <nav class="h-16 shrink-0 bg-white border-t border-slate-100 flex items-center justify-around z-20 px-2 shadow-inner">
+      <!-- Tab 1: Pokedex -->
+      <button onclick="switchTab('pokedex')" id="btn-pokedex" class="flex flex-col items-center justify-center flex-1 h-full py-1.5 transition-colors gap-0.5 select-none text-pokopia-purple font-semibold">
+        <i data-lucide="book-open" class="w-5 h-5"></i>
+        <span class="text-[10px] tracking-tight">도감</span>
+      </button>
+
+      <!-- Tab 2: Growth -->
+      <button onclick="switchTab('growth')" id="btn-growth" class="flex flex-col items-center justify-center flex-1 h-full py-1.5 transition-colors gap-0.5 select-none text-slate-400 hover:text-slate-600">
+        <i data-lucide="sparkles" class="w-5 h-5"></i>
+        <span class="text-[10px] tracking-tight">육성</span>
+      </button>
+
+      <!-- Tab 3: Habitat -->
+      <button onclick="switchTab('habitat')" id="btn-habitat" class="flex flex-col items-center justify-center flex-1 h-full py-1.5 transition-colors gap-0.5 select-none text-slate-400 hover:text-slate-600">
+        <i data-lucide="home" class="w-5 h-5"></i>
+        <span class="text-[10px] tracking-tight">서식지</span>
+      </button>
+
+      <!-- Tab 4: Collection -->
+      <button onclick="switchTab('collection')" id="btn-collection" class="flex flex-col items-center justify-center flex-1 h-full py-1.5 transition-colors gap-0.5 select-none text-slate-400 hover:text-slate-600">
+        <i data-lucide="trophy" class="w-5 h-5"></i>
+        <span class="text-[10px] tracking-tight">대시보드</span>
+      </button>
+    </nav>
+
+  </div>
+
+  <!-- Pokedex JSON Data Injected by Builder Script -->
+  <script>
+    const POKEMON_DATA = /* POKEMON_DATA_PLACEHOLDER */;
+    
+    // Core Application State
+    let pokemonList = [];
+    let activeTab = "pokedex";
+    let searchQuery = "";
+    let growthTypeFilter = null;
+    let habitatTypeFilter = null;
+    let collectionFilterMode = "all";
+
+    // Vision API simulation state
+    let analyzing = false;
+    let resultMessage = null;
+    let errorMsg = null;
+
+    // Type styling helper
+    function getTypeBadgeStyle(type) {
+      const styles = {
+        "풀": { bg: "bg-emerald-500/10", text: "text-emerald-500", border: "border-emerald-500/30" },
+        "독": { bg: "bg-purple-500/10", text: "text-purple-500", border: "border-purple-500/30" },
+        "불꽃": { bg: "bg-rose-500/10", text: "text-rose-500", border: "border-rose-500/30" },
+        "물": { bg: "bg-blue-500/10", text: "text-blue-500", border: "border-blue-500/30" },
+        "비행": { bg: "bg-sky-400/10", text: "text-sky-400", border: "border-sky-400/30" },
+        "벌레": { bg: "bg-lime-500/10", text: "text-lime-500", border: "border-lime-500/30" },
+        "노말": { bg: "bg-slate-400/10", text: "text-slate-400", border: "border-slate-400/30" },
+        "에스퍼": { bg: "bg-pink-500/10", text: "text-pink-500", border: "border-pink-500/30" },
+        "전기": { bg: "bg-amber-400/10", text: "text-amber-400", border: "border-amber-400/30" },
+        "땅": { bg: "bg-amber-700/10", text: "text-amber-700", border: "border-amber-700/30" },
+        "바위": { bg: "bg-stone-500/10", text: "text-stone-500", border: "border-stone-500/30" },
+        "강철": { bg: "bg-cyan-600/10", text: "text-cyan-600", border: "border-cyan-600/30" },
+        "얼음": { bg: "bg-sky-200/20", text: "text-sky-400", border: "border-sky-200/40" },
+        "고스트": { bg: "bg-indigo-600/10", text: "text-indigo-400", border: "border-indigo-600/30" },
+        "악": { bg: "bg-neutral-800/10", text: "text-neutral-500", border: "border-neutral-800/30" },
+        "드래곤": { bg: "bg-violet-600/10", text: "text-violet-500", border: "border-violet-600/30" },
+        "격투": { bg: "bg-orange-600/10", text: "text-orange-500", border: "border-orange-600/30" },
+        "페어리": { bg: "bg-fuchsia-400/10", text: "text-fuchsia-400", border: "border-fuchsia-400/30" },
+      };
+      return styles[type] || { bg: "bg-slate-500/10", text: "text-slate-500", border: "border-slate-500/30" };
+    }
+
+    // Consonant Search Utilities
+    function getChosung(str) {
+      const CHOSUNG = [
+        'ㄱ', 'ㄲ', 'ㄴ', 'ㄷ', 'ㄸ', 'ㄹ', 'ㅁ', 'ㅂ', 'ㅃ',
+        'ㅅ', 'ㅆ', 'ㅇ', 'ㅈ', 'ㅉ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ'
+      ];
+      let result = "";
+      for (let i = 0; i < str.length; i++) {
+        const code = str.charCodeAt(i) - 0xAC00;
+        if (code >= 0 && code <= 11172) {
+          result += CHOSUNG[Math.floor(code / 588)];
+        } else {
+          result += str.charAt(i);
+        }
+      }
+      return result;
+    }
+
+    function isChosungOnly(str) {
+      return /^[ㄱ-ㅎ\s]+$/.test(str);
+    }
+
+    // Initialize state
+    function init() {
+      const stored = localStorage.getItem("pokopia_checked_ids");
+      const checkedIds = stored ? JSON.parse(stored) : [];
+      
+      pokemonList = POKEMON_DATA.map(p => ({
+        ...p,
+        checked: checkedIds.includes(p.id)
+      }));
+
+      updateHeaderProgress();
+      render();
+    }
+
+    function updateHeaderProgress() {
+      const collected = pokemonList.filter(p => p.checked).length;
+      const pct = Math.round((collected / 308) * 100);
+      document.getElementById("header-progress").innerText = `수집율: ${pct}%`;
+    }
+
+    // Toggle checked status
+    function toggleChecked(id) {
+      pokemonList = pokemonList.map(p => 
+        p.id === id ? { ...p, checked: !p.checked } : p
+      );
+
+      const checkedIds = pokemonList.filter(p => p.checked).map(p => p.id);
+      localStorage.setItem("pokopia_checked_ids", JSON.stringify(checkedIds));
+
+      updateHeaderProgress();
+      render();
+    }
+
+    // Tab switcher
+    function switchTab(tab) {
+      activeTab = tab;
+      
+      // Update Tab Bar Active Classes
+      const tabs = ["pokedex", "growth", "habitat", "collection"];
+      tabs.forEach(t => {
+        const btn = document.getElementById(`btn-${t}`);
+        if (t === tab) {
+          btn.className = "flex flex-col items-center justify-center flex-1 h-full py-1.5 transition-colors gap-0.5 select-none text-pokopia-purple font-semibold";
+        } else {
+          btn.className = "flex flex-col items-center justify-center flex-1 h-full py-1.5 transition-colors gap-0.5 select-none text-slate-400 hover:text-slate-600";
+        }
+      });
+
+      render();
+    }
+
+    // Vision API mock simulator
+    function triggerImageUpload() {
+      const input = document.createElement("input");
+      input.type = "file";
+      input.accept = "image/*";
+      input.onchange = function(e) {
+        const file = e.target.files[0];
+        if (!file) return;
+
+        analyzing = true;
+        resultMessage = null;
+        errorMsg = null;
+        render();
+
+        // Simulate local vision parsing
+        setTimeout(() => {
+          analyzing = false;
+          const pool = [1, 4, 7, 47, 79, 108, 300, 305, 306];
+          // Use file size to determine pseudo random pokemon
+          const targetId = pool[file.size % pool.length];
+          const matched = pokemonList.find(p => p.id === targetId);
+
+          if (matched) {
+            resultMessage = `[식별 성공] 포켓몬: ${matched.name_ko} (No.${matched.id})`;
+            if (!matched.checked) {
+              toggleChecked(matched.id);
+            }
+          } else {
+            errorMsg = "포켓몬 매칭에 실패했습니다.";
+          }
+          render();
+        }, 1500);
+      };
+      input.click();
+    }
+
+    // Render contents based on active tab
+    function render() {
+      const main = document.getElementById("main-content");
+      
+      if (activeTab === "pokedex") {
+        renderPokedex(main);
+      } else if (activeTab === "growth") {
+        renderGrowth(main);
+      } else if (activeTab === "habitat") {
+        renderHabitat(main);
+      } else if (activeTab === "collection") {
+        renderCollection(main);
+      }
+
+      // Re-initialize Lucide Icons for dynamic HTML injection
+      lucide.createIcons();
+    }
+
+    // 1. Render Pokedex Tab
+    function renderPokedex(container) {
+      const filtered = pokemonList.filter(p => {
+        if (!searchQuery) return true;
+        const q = searchQuery.trim().toLowerCase();
+        if (isChosungOnly(q)) {
+          return getChosung(p.name_ko).includes(q);
+        } else {
+          return p.name_ko.toLowerCase().includes(q) || p.id.toString() === q;
+        }
+      });
+
+      let cardHtml = "";
+      if (filtered.length === 0) {
+        cardHtml = `
+          <div class="flex flex-col items-center justify-center py-20 text-slate-400">
+            <i data-lucide="alert-circle" class="w-10 h-10 mb-2 stroke-1"></i>
+            <p class="text-sm">검색 결과에 맞는 포켓몬이 없습니다.</p>
+          </div>
+        `;
+      } else {
+        cardHtml = `
+          <div class="grid grid-cols-2 gap-3 pb-8">
+            ${filtered.map(p => {
+              const checkedClass = p.checked
+                ? "border-pokopia-purple bg-gradient-to-br from-white to-pokopia-purple/5 ring-1 ring-pokopia-purple/20 scale-[1.01]"
+                : "border-slate-200 grayscale-[0.8] opacity-75 hover:grayscale-[0.2] hover:opacity-95";
+              const checkIconClass = p.checked
+                ? "bg-pokopia-purple border-pokopia-purple text-white scale-110 shadow-sm"
+                : "border-slate-300 bg-slate-50 text-transparent";
+
+              const badges = p.type.map(t => {
+                const s = getTypeBadgeStyle(t);
+                return `<span class="text-[10px] font-medium px-2 py-0.5 border rounded-full ${s.bg} ${s.text} ${s.border}">${t}</span>`;
+              }).join("");
+
+              return `
+                <div onclick="toggleChecked(${p.id})" class="relative p-3.5 bg-white border rounded-2xl shadow-sm transition-all duration-300 cursor-pointer select-none group flex flex-col justify-between h-36 ${checkedClass} hover:shadow-md hover:scale-[1.02]">
+                  <div class="flex items-center justify-between">
+                    <span class="text-xs font-mono text-slate-400">No.${p.id.toString().padStart(3, "0")}</span>
+                    <div class="w-5 h-5 rounded-full flex items-center justify-center border transition-all ${checkIconClass}">
+                      <i data-lucide="check" class="w-3 h-3 stroke-[3]"></i>
+                    </div>
+                  </div>
+                  <div class="my-2">
+                    <h3 class="font-bold text-base text-slate-800 tracking-tight">${p.name_ko}</h3>
+                  </div>
+                  <div class="flex flex-wrap gap-1">
+                    ${badges}
+                  </div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        `;
+      }
+
+      container.innerHTML = `
+        <div class="flex-1 flex flex-col overflow-hidden h-full">
+          <div class="p-4 bg-white border-b border-slate-100 flex flex-col gap-3 shrink-0">
+            <div class="relative flex items-center">
+              <span class="absolute left-3 text-slate-400">
+                <i data-lucide="search" class="w-[18px] h-[18px]"></i>
+              </span>
+              <input
+                type="text"
+                id="search-input"
+                value="${searchQuery}"
+                oninput="searchQuery=this.value; render();"
+                placeholder="포켓몬 이름 또는 번호 검색 (초성 가능)"
+                class="w-full pl-10 pr-12 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-pokopia-purple transition-all"
+              />
+              <button onclick="triggerImageUpload()" class="absolute right-2 flex items-center justify-center p-2 bg-pokopia-purple hover:bg-pokopia-dark text-white rounded-lg cursor-pointer transition-all shadow-md active:scale-95">
+                <i data-lucide="camera" class="w-4 h-4"></i>
+              </button>
+            </div>
+
+            <!-- Vision Loaders -->
+            ${analyzing ? `
+              <div class="flex items-center gap-2 p-3 bg-indigo-50 border border-indigo-100 rounded-xl text-xs text-indigo-700 animate-pulse">
+                <i data-lucide="loader" class="w-[14px] h-[14px] animate-spin"></i>
+                <span>이미지를 정밀 식별 분석 중입니다...</span>
+              </div>
+            ` : ""}
+            ${resultMessage ? `
+              <div class="flex items-center gap-2 p-3 bg-emerald-50 border border-emerald-100 rounded-xl text-xs text-emerald-800">
+                <i data-lucide="check" class="w-[14px] h-[14px] text-emerald-500"></i>
+                <span>${resultMessage} - 도감에 반영되었습니다.</span>
+              </div>
+            ` : ""}
+            ${errorMsg ? `
+              <div class="flex items-center gap-2 p-3 bg-rose-50 border border-rose-100 rounded-xl text-xs text-rose-800">
+                <i data-lucide="alert-circle" class="w-[14px] h-[14px] text-rose-500"></i>
+                <span>${errorMsg}</span>
+              </div>
+            ` : ""}
+          </div>
+          <div class="flex-1 overflow-y-auto p-4 no-scrollbar bg-slate-50">
+            ${cardHtml}
+          </div>
+        </div>
+      `;
+      // Maintain focus on search input if rendering inside typing
+      const searchInput = document.getElementById("search-input");
+      if (searchInput) {
+        searchInput.focus();
+        searchInput.setSelectionRange(searchQuery.length, searchQuery.length);
+      }
+    }
+
+    // 2. Render Growth Tab
+    function renderGrowth(container) {
+      const allTypes = ["풀", "독", "불꽃", "물", "비행", "벌레", "노말", "에스퍼", "전기", "땅", "바위", "강철", "얼음", "고스트", "악", "드래곤", "격투", "페어리"];
+      
+      const filtered = pokemonList.filter(p => {
+        if (growthTypeFilter && !p.type.includes(growthTypeFilter)) return false;
+        if (!searchQuery) return true;
+        const q = searchQuery.trim().toLowerCase();
+        if (isChosungOnly(q)) {
+          return getChosung(p.name_ko).includes(q);
+        } else {
+          return p.name_ko.toLowerCase().includes(q) || p.id.toString() === q;
+        }
+      });
+
+      const filterBadges = allTypes.map(t => {
+        const activeClass = growthTypeFilter === t
+          ? "bg-pokopia-purple border-pokopia-purple text-white shadow-sm"
+          : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100";
+        return `<button onclick="growthTypeFilter='${t}'; render();" class="px-3 py-1 text-xs font-semibold rounded-full border transition-all shrink-0 ${activeClass}">${t}</button>`;
+      }).join("");
+
+      const activeAllClass = growthTypeFilter === null
+        ? "bg-pokopia-purple border-pokopia-purple text-white shadow-sm"
+        : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100";
+
+      let listHtml = "";
+      if (filtered.length === 0) {
+        listHtml = `
+          <div class="flex flex-col items-center justify-center py-20 text-slate-400">
+            <i data-lucide="alert-circle" class="w-10 h-10 mb-2 stroke-1"></i>
+            <p class="text-sm">해당 조건에 맞는 육성 팁이 없습니다.</p>
+          </div>
+        `;
+      } else {
+        listHtml = `
+          <div class="flex flex-col gap-4 pb-12">
+            ${filtered.map(p => {
+              const borderLeftClass = p.checked ? "border-l-4 border-l-pokopia-purple" : "opacity-75";
+              const badges = p.type.map(t => {
+                const s = getTypeBadgeStyle(t);
+                return `<span class="text-[9px] px-1.5 py-0.2 border rounded ${s.bg} ${s.text} ${s.border}">${t}</span>`;
+              }).join("");
+
+              let intimacyTip = "";
+              let growthTip = "";
+              const matchIntimacy = p.core_tip.match(/\[\uCE5C\uBC00\uB3C4 \uC0C1\uC2B9\](.*?)(?=\[\uC561\uC131\]|\[\uC561\uC131 \uD301\]|\[\uC721\uC131 \uD301\]|$)/);
+              const matchGrowth = p.core_tip.match(/\[\uC721\uC131 \uD301\](.*)/);
+              
+              if (matchIntimacy) intimacyTip = matchIntimacy[1].trim();
+              if (matchGrowth) growthTip = matchGrowth[1].trim();
+              if (!intimacyTip && !growthTip) intimacyTip = p.core_tip;
+
+              return `
+                <div class="p-4 bg-white border border-slate-200 rounded-2xl shadow-sm transition-all ${borderLeftClass}">
+                  <div class="flex items-center justify-between border-b border-slate-100 pb-2.5 mb-3">
+                    <div class="flex items-center gap-2">
+                      <span class="text-xs font-semibold text-slate-400 font-mono">No.${p.id.toString().padStart(3, "0")}</span>
+                      <h3 class="font-bold text-slate-800 text-sm">${p.name_ko}</h3>
+                      ${badges}
+                    </div>
+                    <span class="text-[10px] px-2 py-0.5 rounded-full font-bold ${p.checked ? 'bg-pokopia-light text-pokopia-dark' : 'bg-slate-100 text-slate-400'}">
+                      ${p.checked ? '보유 중' : '미보유'}
+                    </span>
+                  </div>
+                  <div class="flex flex-col gap-2.5">
+                    <div class="flex gap-2">
+                      <i data-lucide="heart" class="w-3.5 h-3.5 mt-0.5 text-rose-400 shrink-0 fill-current"></i>
+                      <div class="flex flex-col">
+                        <span class="text-[10px] font-bold text-rose-500 uppercase tracking-wider">친밀도 상승 조건</span>
+                        <p class="text-xs text-slate-600 font-medium leading-relaxed">${intimacyTip}</p>
+                      </div>
+                    </div>
+                    <div class="flex gap-2">
+                      <i data-lucide="sparkles" class="w-3.5 h-3.5 mt-0.5 text-pokopia-purple shrink-0 fill-current"></i>
+                      <div class="flex flex-col">
+                        <span class="text-[10px] font-bold text-pokopia-purple uppercase tracking-wider">마을 개척 & 육성 팁</span>
+                        <p class="text-xs text-slate-600 font-medium leading-relaxed">${growthTip}</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        `;
+      }
+
+      container.innerHTML = `
+        <div class="flex-1 flex flex-col overflow-hidden h-full">
+          <div class="p-4 bg-white border-b border-slate-100 flex flex-col gap-3 shrink-0">
+            <div class="relative flex items-center">
+              <span class="absolute left-3 text-slate-400">
+                <i data-lucide="search" class="w-[18px] h-[18px]"></i>
+              </span>
+              <input
+                type="text"
+                id="search-input"
+                value="${searchQuery}"
+                oninput="searchQuery=this.value; render();"
+                placeholder="포켓몬 이름으로 육성 팁 검색..."
+                class="w-full pl-10 pr-4 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-pokopia-purple transition-all"
+              />
+            </div>
+            <div class="flex gap-1.5 overflow-x-auto no-scrollbar pb-1 -mx-4 px-4">
+              <button onclick="growthTypeFilter=null; render();" class="px-3 py-1 text-xs font-semibold rounded-full border transition-all shrink-0 ${activeAllClass}">전체</button>
+              ${filterBadges}
+            </div>
+          </div>
+          <div class="flex-1 overflow-y-auto p-4 bg-slate-50 no-scrollbar">
+            ${listHtml}
+          </div>
+        </div>
+      `;
+      const searchInput = document.getElementById("search-input");
+      if (searchInput) {
+        searchInput.focus();
+        searchInput.setSelectionRange(searchQuery.length, searchQuery.length);
+      }
+    }
+
+    // 3. Render Habitat Tab
+    function renderHabitat(container) {
+      const allTypes = ["풀", "독", "불꽃", "물", "비행", "벌레", "노말", "에스퍼", "전기", "땅", "바위", "강철", "얼음", "고스트", "악", "드래곤", "격투", "페어리"];
+      
+      const filtered = pokemonList.filter(p => {
+        if (habitatTypeFilter && !p.type.includes(habitatTypeFilter)) return false;
+        if (!searchQuery) return true;
+        const q = searchQuery.trim().toLowerCase();
+        if (isChosungOnly(q)) {
+          return getChosung(p.name_ko).includes(q);
+        } else {
+          return p.name_ko.toLowerCase().includes(q) || p.id.toString() === q;
+        }
+      });
+
+      const filterBadges = allTypes.map(t => {
+        const activeClass = habitatTypeFilter === t
+          ? "bg-pokopia-purple border-pokopia-purple text-white shadow-sm"
+          : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100";
+        return `<button onclick="habitatTypeFilter='${t}'; render();" class="px-3 py-1 text-xs font-semibold rounded-full border transition-all shrink-0 ${activeClass}">${t}</button>`;
+      }).join("");
+
+      const activeAllClass = habitatTypeFilter === null
+        ? "bg-pokopia-purple border-pokopia-purple text-white shadow-sm"
+        : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100";
+
+      let listHtml = "";
+      if (filtered.length === 0) {
+        listHtml = `
+          <div class="flex flex-col items-center justify-center py-20 text-slate-400">
+            <i data-lucide="alert-circle" class="w-10 h-10 mb-2 stroke-1"></i>
+            <p class="text-sm">해당 조건에 맞는 서식지 가이드가 없습니다.</p>
+          </div>
+        `;
+      } else {
+        listHtml = `
+          <div class="flex flex-col gap-4 pb-12">
+            ${filtered.map(p => {
+              const borderLeftClass = p.checked ? "border-l-4 border-l-cyan-500" : "opacity-75";
+              const badges = p.type.map(t => {
+                const s = getTypeBadgeStyle(t);
+                return `<span class="text-[9px] px-1.5 py-0.2 border rounded ${s.bg} ${s.text} ${s.border}">${t}</span>`;
+              }).join("");
+
+              let furnitureReq = "";
+              let envReq = "";
+              const matchFurniture = p.habitat.match(/\[\uD544\uC218 \uAC00\uAD6C\](.*?)(?=\[\uD658\uACBD\]|$)/);
+              const matchFurnitureAlt = p.habitat.match(/\[\uD544\uC218 \uC804\uC2A4 \uAC00\uAD6C\](.*?)(?=\[\uD658\uACBD\]|$)/);
+              const matchEnv = p.habitat.match(/\[\uD658\uACBD\](.*)/);
+
+              if (matchFurniture) furnitureReq = matchFurniture[1].trim();
+              else if (matchFurnitureAlt) furnitureReq = "[전설] " + matchFurnitureAlt[1].trim();
+              
+              if (matchEnv) envReq = matchEnv[1].trim();
+              if (!furnitureReq && !envReq) furnitureReq = p.habitat;
+
+              return `
+                <div class="p-4 bg-white border border-slate-200 rounded-2xl shadow-sm transition-all ${borderLeftClass}">
+                  <div class="flex items-center justify-between border-b border-slate-100 pb-2.5 mb-3">
+                    <div class="flex items-center gap-2">
+                      <span class="text-xs font-semibold text-slate-400 font-mono">No.${p.id.toString().padStart(3, "0")}</span>
+                      <h3 class="font-bold text-slate-800 text-sm">${p.name_ko}</h3>
+                      ${badges}
+                    </div>
+                  </div>
+                  <div class="flex flex-col gap-2.5">
+                    ${furnitureReq ? `
+                      <div class="flex gap-2">
+                        <i data-lucide="home" class="w-3.5 h-3.5 mt-0.5 text-cyan-500 shrink-0 fill-cyan-50"></i>
+                        <div class="flex flex-col">
+                          <span class="text-[10px] font-bold text-cyan-600 uppercase tracking-wider">필수 가구 및 조건</span>
+                          <p class="text-xs text-slate-600 font-medium leading-relaxed">${furnitureReq}</p>
+                        </div>
+                      </div>
+                    ` : ""}
+                    ${envReq ? `
+                      <div class="flex gap-2">
+                        <i data-lucide="cloud-sun" class="w-3.5 h-3.5 mt-0.5 text-amber-500 shrink-0"></i>
+                        <div class="flex flex-col">
+                          <span class="text-[10px] font-bold text-amber-600 uppercase tracking-wider">서식 환경 & 기후 조건</span>
+                          <p class="text-xs text-slate-600 font-medium leading-relaxed">${envReq}</p>
+                        </div>
+                      </div>
+                    ` : ""}
+                  </div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        `;
+      }
+
+      container.innerHTML = `
+        <div class="flex-1 flex flex-col overflow-hidden h-full">
+          <div class="p-4 bg-white border-b border-slate-100 flex flex-col gap-3 shrink-0">
+            <div class="relative flex items-center">
+              <span class="absolute left-3 text-slate-400">
+                <i data-lucide="search" class="w-[18px] h-[18px]"></i>
+              </span>
+              <input
+                type="text"
+                id="search-input"
+                value="${searchQuery}"
+                oninput="searchQuery=this.value; render();"
+                placeholder="서식지 요구 가구 및 포켓몬 검색..."
+                class="w-full pl-10 pr-4 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-pokopia-purple transition-all"
+              />
+            </div>
+            <div class="flex gap-1.5 overflow-x-auto no-scrollbar pb-1 -mx-4 px-4">
+              <button onclick="habitatTypeFilter=null; render();" class="px-3 py-1 text-xs font-semibold rounded-full border transition-all shrink-0 ${activeAllClass}">전체</button>
+              ${filterBadges}
+            </div>
+          </div>
+          <div class="flex-1 overflow-y-auto p-4 bg-slate-50 no-scrollbar">
+            ${listHtml}
+          </div>
+        </div>
+      `;
+      const searchInput = document.getElementById("search-input");
+      if (searchInput) {
+        searchInput.focus();
+        searchInput.setSelectionRange(searchQuery.length, searchQuery.length);
+      }
+    }
+
+    // 4. Render Collection Tab
+    function renderCollection(container) {
+      const total = 308;
+      const collected = pokemonList.filter(p => p.checked).length;
+      const missing = total - collected;
+      const percentage = Math.round((collected / total) * 100);
+
+      const filtered = pokemonList.filter(p => {
+        if (collectionFilterMode === "collected") return p.checked;
+        if (collectionFilterMode === "missing") return !p.checked;
+        return true;
+      });
+
+      const btnAllClass = collectionFilterMode === "all" ? "bg-slate-800 border-slate-800 text-white shadow-sm" : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100";
+      const btnCollectedClass = collectionFilterMode === "collected" ? "bg-pokopia-purple border-pokopia-purple text-white shadow-sm" : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100";
+      const btnMissingClass = collectionFilterMode === "missing" ? "bg-slate-400 border-slate-400 text-white shadow-sm" : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100";
+
+      let gridHtml = "";
+      if (filtered.length === 0) {
+        gridHtml = `
+          <div class="flex flex-col items-center justify-center py-20 text-slate-400">
+            <i data-lucide="check-circle" class="w-10 h-10 mb-2 stroke-1"></i>
+            <p class="text-sm">수집 필터 결과가 비어 있습니다.</p>
+          </div>
+        `;
+      } else {
+        gridHtml = `
+          <div class="grid grid-cols-2 gap-3 pb-12">
+            ${filtered.map(p => {
+              const borderClass = p.checked ? "border-pokopia-purple bg-pokopia-purple/5" : "border-slate-200 opacity-60 grayscale-[0.8] hover:grayscale-[0.3]";
+              const checkClass = p.checked ? "bg-pokopia-purple border-pokopia-purple text-white shadow-sm" : "border-slate-300 bg-slate-50 text-transparent";
+              return `
+                <div onclick="toggleChecked(${p.id})" class="p-3 bg-white border rounded-2xl shadow-sm cursor-pointer transition-all duration-300 flex items-center justify-between select-none ${borderClass} hover:scale-[1.02]">
+                  <div class="flex flex-col">
+                    <span class="text-[10px] font-mono text-slate-400">#${p.id.toString().padStart(3, "0")}</span>
+                    <span class="font-bold text-slate-800 text-sm tracking-tight leading-tight">${p.name_ko}</span>
+                  </div>
+                  <div class="w-6 h-6 rounded-lg flex items-center justify-center border transition-all ${checkClass}">
+                    <i data-lucide="check-circle" class="w-3.5 h-3.5"></i>
+                  </div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        `;
+      }
+
+      container.innerHTML = `
+        <div class="flex-1 flex flex-col overflow-hidden h-full bg-slate-50">
+          <div class="p-4 bg-white border-b border-slate-100 shrink-0 flex flex-col gap-4">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <i data-lucide="trophy" class="w-5 h-5 text-amber-500"></i>
+                <h2 class="text-base font-bold text-slate-800">모험 도감 수집 대시보드</h2>
+              </div>
+              <span class="text-xs bg-slate-100 text-slate-500 font-semibold px-2 py-0.5 rounded-full">로컬 런타임</span>
+            </div>
+
+            <!-- Gauge Progress Card -->
+            <div class="bg-gradient-to-r from-pokopia-purple to-indigo-600 text-white rounded-2xl p-5 shadow-md relative overflow-hidden">
+              <div class="absolute -right-8 -bottom-8 w-28 h-28 bg-white/10 rounded-full blur-xl"></div>
+              <div class="flex items-center justify-between">
+                <div class="flex flex-col gap-1 z-10">
+                  <span class="text-xs text-pokopia-light font-medium uppercase tracking-wider">전체 완성도</span>
+                  <div class="flex items-baseline gap-1">
+                    <span class="text-4xl font-extrabold tracking-tight font-mono">${percentage}</span>
+                    <span class="text-xl font-bold">%</span>
+                  </div>
+                </div>
+                <div class="flex flex-col text-right text-xs gap-1 font-medium z-10 text-indigo-100">
+                  <div class="flex items-center gap-1.5 justify-end">
+                    <i data-lucide="check-circle" class="w-3 h-3 text-white"></i>
+                    <span>수집: <b>${collected}</b> / ${total}</span>
+                  </div>
+                  <div class="flex items-center gap-1.5 justify-end">
+                    <i data-lucide="circle" class="w-3 h-3 text-white/70"></i>
+                    <span>미수집: <b>${missing}</b>마리</span>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-4 w-full bg-black/20 h-2.5 rounded-full overflow-hidden z-10 relative">
+                <div class="bg-white h-full rounded-full transition-all duration-700 ease-out" style="width: ${percentage}%"></div>
+              </div>
+            </div>
+
+            <!-- Toggle Filter bar -->
+            <div class="grid grid-cols-3 gap-2">
+              <button onclick="collectionFilterMode='all'; render();" class="py-2 px-1 text-xs font-bold rounded-xl border flex flex-col items-center gap-0.5 transition-all ${btnAllClass}">
+                <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+                <span>전체 (${total})</span>
+              </button>
+              <button onclick="collectionFilterMode='collected'; render();" class="py-2 px-1 text-xs font-bold rounded-xl border flex flex-col items-center gap-0.5 transition-all ${btnCollectedClass}">
+                <i data-lucide="flame" class="w-3.5 h-3.5"></i>
+                <span>수집 완료 (${collected})</span>
+              </button>
+              <button onclick="collectionFilterMode='missing'; render();" class="py-2 px-1 text-xs font-bold rounded-xl border flex flex-col items-center gap-0.5 transition-all ${btnMissingClass}">
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                <span>미수집 (${missing})</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex-1 overflow-y-auto p-4 no-scrollbar">
+            ${gridHtml}
+          </div>
+        </div>
+      `;
+    }
+
+    // Run app!
+    init();
+  </script>
+</body>
+</html>
